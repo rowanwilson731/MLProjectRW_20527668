@@ -1,8 +1,8 @@
 # README
 
-Machine Learning for Engineers Coursework.
+Machine Learning for Engineers Coursework - MMME4125
 
-Rowan Wilson.
+Rowan Wilson
 
 Student Number: 20527668
 
